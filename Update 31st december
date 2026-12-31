@@ -1,0 +1,29 @@
+SO we need to plan for Biplane 5.0 
+
+THe entire problem with a Biplane is that its too damn heavy.. So we just need to make it lighter right?
+Ladies and gentlemen im happy to explain to yall that after 
+Biplane 1.0 :- Full depron contruction with heavy AF 3d printed plastic parts made to participate in RC Plane competition organised by aeromodelling club of IIT Bombay in 2025
+Biplane 2.0 :- Full depron with powerful motor and heavy AF 3d printed pla parts made to be displayed at the Airshow organised by aeromodelling club of IIT Bomaby in 2026.
+Biplane 3.0 :- Full depron with powerful motor and lighter 3d printed parts made as a prototype for participating in the Boeing Aeromodelling Challenge 2026
+Biplane 4.0 (aka bloodfinger):- with full carbon fibre body and balsa wood wing construction made as the main participating plane of Boeing Aeromodelling challenge 2026.
+
+Biplane 5.0
+This is the plane i am making for the airshow organised by aeromodelling club in 2027.
+My main goals in this plane are:- 
+1. Bring it below 1000 g barrier, the lightest biplane ive made still weighed in at 1100 grams......I need that number to go below 900 for my own satisfaction.
+2. It should fly at a T/W ratio of 0.5
+3. It should be able to carry and unfurl a banner at transmitter's command.
+
+SOLVING ISSUE 1:- WEIGHT
+So for Biplane 5.0, we turn to composites.... 
+Carbon fiber is ideal for this task but I really want to experiment and make my own composite. For this reason i talked with some expert to know more about the different composites available.
+Long story short, Composites are fabrics with epoxy sticking two layers together.
+So if i just have two layers with epoxy itll be really stiff and guestimatically should make a pretty good wing. That my entire hypothesis. So for an initial experiment im choosing knitted polyester fabric with epoxy.
+Polyester was chosen because it is readily available where i live and honestly i dont need the stiffness given by carbon fibre. I just need some basic stiffness for the wing.
+THe inside of this wing will be mostly empty and very low infill 3D printed parts as supports for the aileron servos and fuselage holder..
+My target is to get the entire wing set under 300 gram.
+THe electronics will themselves weigh in around 300 gram. leaving 300 gram for payload mechanism, fuselage and tail. This leaves a generous 100 gram for miscellenous stuff.
+
+My configuration for this plane is a very challenging one.
+S1223 airfoil, 3 degree Angle of attack, 30cm wing chord. two wingss with gap of 30cm. positive stagger of 25 percent chord lenght. 4 Ailerons individually controlled.
+
